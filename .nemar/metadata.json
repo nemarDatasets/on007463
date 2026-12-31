@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Very-High-Density Diffuse Optical Tomography System Validation Dataset",
-  "description": "This dataset contains paired very high-density diffuse optical tomography (VHD-DOT) and fMRI recordings from 8 participants performing functional localizer and movie-viewing tasks. VHD-DOT data are stored in SNIRF format in the first two sessions per subject, while later sessions hold fMRI data in NIfTI format. Preprocessed fMRI data used for comparison with VHD-DOT are provided in the derivatives folder, supporting validation of whole-head optical brain mapping.",
+  "description": "This dataset contains recordings from 8 participants who completed functional localizer and movie-viewing tasks using both whole-head very high-density diffuse optical tomography (VHD-DOT) and fMRI. VHD-DOT data are stored in SNIRF format in sessions 1 and 2, and fMRI data in NIfTI format in later sessions. Preprocessed fMRI data used for comparison with VHD-DOT are provided in the derivatives folder, supporting validation of the VHD-DOT system.",
   "methods_description": "Each participant completed functional localizer and movie-viewing tasks during VHD-DOT sessions (sessions 1-2, SNIRF format) and separate fMRI sessions (session 3 onward, NIfTI format). Preprocessed fMRI data are provided for comparison with the VHD-DOT results.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -39,24 +39,22 @@
       "term": "diffuse optical tomography"
     },
     {
+      "term": "VHD-DOT"
+    },
+    {
       "term": "fMRI"
     },
     {
-      "term": "functional neuroimaging"
-    },
-    {
-      "term": "movie viewing"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "functional localizer"
     },
     {
-      "term": "SNIRF"
+      "term": "movie viewing"
     },
     {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -79,19 +77,37 @@
       "identifier": "https://nemar.org/dataset/on007463",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/imag.a.54",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
     {
-      "funder_name": "National Institutes of Health"
+      "funder_name": "NIH",
+      "award_number": "U01EB027005"
     },
     {
-      "funder_name": "National Institutes of Health",
-      "award_number": "Not specified in source metadata"
+      "funder_name": "NIH",
+      "award_number": "R01NS090874"
     },
     {
-      "funder_name": "National Institutes of Health",
-      "award_number": "Award numbers not specified in available metadata"
+      "funder_name": "NIH",
+      "award_number": "R01EB03491902"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "R01MH122751"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "F31NS110261"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "T32EB014855"
     }
   ],
   "resource_type_specific": "fNIRS Dataset",
@@ -114,5 +130,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "846a7994aa4e83dbaccb1493939cc4ef3aa7ea485cacff270e2cf638fefa208c"
+  "resource_type_general": "Dataset",
+  "source_hash": "f8df454ccfadff67a02b3a8d6b71689bb179fb87a806f33c363ea39e1dc5e8ba"
 }
